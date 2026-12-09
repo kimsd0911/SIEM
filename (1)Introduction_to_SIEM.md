@@ -6,7 +6,7 @@ why it's essential to have a centralized solution to collect these logs.
 
 ![Linux/Windows-based Endpoints](image.png)
 
-(The image below shows an example of a simple network that comprises multiple Linux/Windows-based Endpoints, one data server, and one website. )
+(The image above shows an example of a simple network that comprises multiple Linux/Windows-based Endpoints, one data server, and one website. )
 
 Each device (log source) generates logs. Log sources can be broadly categorized as:
 
@@ -23,7 +23,7 @@ Core SIEM capabilities: Log collection, parsing, and real-time alerting
 
 ❓Questions About SIEM Limitations
 
-SIEM centralizes logs and correlates events to identify potential threats. However:
+►SIEM centralizes logs and correlates events to identify potential threats. However:
 
 1. Can a SIEM detect every threat?
 
@@ -37,7 +37,9 @@ SIEM centralizes logs and correlates events to identify potential threats. Howev
 
     : Not completely. Because it contains sensitive logs and has access to important systems, it should be protected with access controls, multifactor authentication, regular updates, and backups.
 
-Ways to Address These Limitations
+
+
+►Ways to Address These Limitations
 Security operations teams can reduce these risks by:
 
 1. Monitoring log collection, conducting regular checks, and maintaining an incident response plan.

@@ -13,6 +13,8 @@ Windows endpoint logs can be forwarded to a SIEM when log collection is configur
 (When a Windows system experienced a disk-space issue, I followed the administrator’s instructions during night shifts to access the affected drive and delete the largest log files.)
 
 
+
+
 2. Linux Machine
 
   Linux Log Monitoring and Disk-Space Response

@@ -1,0 +1,5 @@
+- **Comprise:** to consist of or be made up of  
+- **Registry:** A central database in Windows that stores system and application settings, which programs and the operating system read and use.  
+- **Host-centric:** Focused on individual network-connected devices, such as laptops, desktops, and servers.  
+- **Network-centric:** Focused on the network itself, such as routers and network traffic.  
+- **Ingest:** In IT, to collect and import data into a system for processing or analysis.

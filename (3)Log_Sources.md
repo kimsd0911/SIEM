@@ -2,7 +2,7 @@ Network-connected devices record activity in logs. Here’s an example of how to
 
 1. Windows machine
 
-Open the Run dialog, type eventvwr.msc, and press Enter to launch Event Viewer. In the left pane, review the Application and System logs, where application and system errors are recorded.
+  Open the Run dialog, type eventvwr.msc, and press Enter to launch Event Viewer. In the left pane, review the Application and System logs, where application and system errors are recorded.
 
 Event Viewer can help identify errors and investigate issues. Once the cause is understood, the relevant service or application may be restarted if appropriate.
 
@@ -12,9 +12,10 @@ Windows endpoint logs can be forwarded to a SIEM when log collection is configur
 
 (When a Windows system experienced a disk-space issue, I followed the administrator’s instructions during night shifts to access the affected drive and delete the largest log files.)
 
+
 2. Linux Machine
 
-Linux Log Monitoring and Disk-Space Response
+  Linux Log Monitoring and Disk-Space Response
 Linux systems store event, error, and warning logs, which can be forwarded to a SIEM for continuous monitoring. Common log locations include:
 
 /var/log/httpd: HTTP request, response, and error logs
@@ -43,20 +44,22 @@ SIEM Detection Rules and Alert Triage
 
 SIEM solutions use detection rules to evaluate log events and generate alerts when specified conditions are met. For example:
 
-If a user has five failed login attempts within 10 seconds, generate an alert for Multiple Failed Login Attempts.
+►If a user has five failed login attempts within 10 seconds, generate an alert for Multiple Failed Login Attempts.
 
-Generate an alert when Windows event logs show a specified Event ID and the execution of the whoami process.
+►Generate an alert when Windows event logs show a specified Event ID and the execution of the whoami process.
 
-When monitoring a SIEM, analysts often spend much of their time reviewing dashboards. When an alert is triggered, they examine the related events and determine whether the activity meets the alert conditions. This requires the ability to identify and filter out false positives.
+-When monitoring a SIEM, analysts often spend much of their time reviewing dashboards. When an alert is triggered, they examine the related events and determine whether the activity meets the alert conditions. This requires the ability to identify and filter out false positives.
 
 False positive: Tune the detection rule, if appropriate, to reduce similar false positives.
 
 True positive: Investigate further.
 Confirmed suspicious activity: Follow the incident response process, which may include isolating the affected host.
 
+---------------------------------------------------------------------------------------------------------------------
+
 →In my previous role, host isolation was handled by the Information Security team. Our process involved monitoring alerts through the WAF platform, notifying the team, and having them block the relevant IP address.
 
-Event ID 104 is generated when an event log is cleared.
+(Event ID 104 is generated when an event log is cleared.)
 
 Based on my monitoring experience, when a CPU or memory usage alert occurred, I observed the system for one hour and notified the manager if the alert remained active. Some server, batch-job, and security alerts were designated in advance as not requiring notification. It was important to keep those exception lists up to date and communicate with the relevant teams in advance.
 

@@ -27,15 +27,15 @@ SIEM centralizes logs and correlates events to identify potential threats. Howev
 
 1. Can a SIEM detect every threat?
 
-: No. It may miss threats if relevant logs are not collected or if no detection rule exists for the activity.
+   : No. It may miss threats if relevant logs are not collected or if no detection rule exists for the activity.
 
 2. Can a SIEM generate false positives?
 
- : Yes. Legitimate activity may match suspicious patterns and trigger an alert. Rules should be tuned to the environment, and analysts should investigate alerts.
+    : Yes. Legitimate activity may match suspicious patterns and trigger an alert. Rules should be tuned to the environment, and analysts should investigate alerts.
 
 3. Is a SIEM itself protected from attacks?
 
- : Not completely. Because it contains sensitive logs and has access to important systems, it should be protected with access controls, multifactor authentication, regular updates, and backups.
+    : Not completely. Because it contains sensitive logs and has access to important systems, it should be protected with access controls, multifactor authentication, regular updates, and backups.
 
 Ways to Address These Limitations
 Security operations teams can reduce these risks by:

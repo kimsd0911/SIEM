@@ -4,9 +4,15 @@
 
 
 
+
+
+
 ![Dashboard](image-5.png)
 
 (Process alert: cudominer.exe detected (1 instance).)
+
+
+
 
 
 
